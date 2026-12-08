@@ -62,9 +62,6 @@ Ensure you have **Node.js** (v18 or higher) and npm installed.
 ├── index.html
 └── package.json
 
-
-
-    vite-mini-project/
 │
 ├── 📁 public/                 # Static assets served directly
 │   └── 📄 icons.svg           # Global SVG icon sprite
