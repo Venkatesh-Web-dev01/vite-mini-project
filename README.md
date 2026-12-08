@@ -93,6 +93,7 @@ Ensure you have **Node.js** (v18 or higher) and npm installed.
 <details>
 <summary><b>🔍 View Full Project File Tree</b></summary>
 
+
 ```text
 vite-mini-project/
 ├── public/
