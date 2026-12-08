@@ -91,23 +91,6 @@ Ensure you have **Node.js** (v18 or higher) and npm installed.
 <summary><b>🔍 View Full Project File Tree</b></summary>
 
 
-```text
-vite-mini-project/
-├── public/
-│   └── icons.svg
-├── src/
-│   ├── assets/
-│   ├── App.css
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-└── package.json
-
-    subgraph Component State
-        C -->|useState| I[Interactive Counter]
-    end
-
 > [!NOTE]
 > 🟦 **Blue Alert:** Useful information or highlights for users.
 
