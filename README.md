@@ -47,21 +47,6 @@ Ensure you have **Node.js** (v18 or higher) and npm installed.
    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
    cd your-repo-name
 
-.PORJECT STRUCTURE   
-├── public/
-│   └── icons.svg
-├── src/
-│   ├── assets/
-│   │   ├── hero.png
-│   │   ├── react.svg
-│   │   └── vite.svg
-│   ├── App.css
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-└── package.json
-
 │
 ├── 📁 public/                 # Static assets served directly
 │   └── 📄 icons.svg           # Global SVG icon sprite
